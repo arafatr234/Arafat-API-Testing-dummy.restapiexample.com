@@ -1,0 +1,96 @@
+{
+	"info": {
+		"_postman_id": "448504a6-8a31-4431-aded-ccdc269d5037",
+		"name": "Dummi API",
+		"description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49016424",
+		"_collection_link": "https://arafatr234-4181136.postman.co/workspace/Mohammad-arafat-chowdhury's-Wor~61222bfa-0bef-49e5-8c2a-91bd72348909/collection/49016424-448504a6-8a31-4431-aded-ccdc269d5037?action=share&source=collection_link&creator=49016424"
+	},
+	"item": [
+		{
+			"name": "list of all employee",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/employees",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"employees"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get single employee",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/employee/1",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"employee",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create new record",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/create",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update employee record",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}/update/21",
+					"host": [
+						"{{BaseURL}}"
+					],
+					"path": [
+						"update",
+						"21"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete an employee record",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{BaseURL}}",
+					"host": [
+						"{{BaseURL}}"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
